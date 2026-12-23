@@ -6,6 +6,9 @@ Built for the hackathon problem: *Affordable Assistive Communication Tool for Sp
 
 ## The problem
 
+
+
+
 Dedicated communication devices are expensive, many apps need the internet, most are English-only, small buttons exclude users with tremor or low vision, and very few tools measure whether they actually help. ClearVoice runs in a browser on an ordinary phone, tablet or laptop and installs as an app (PWA).
 
 ## Features
