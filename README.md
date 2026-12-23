@@ -45,9 +45,11 @@ Browser (React PWA)  ──►  Express server  ──►  Gemini API
   data in localStorage      API key stays on the server
 ```
 
+
 - Boards, settings and evaluation logs stay on the device.
 - Face detection (MediaPipe) runs in the browser. **No video leaves the device.**
 - Only Telugu translation and Telugu voice need the internet and the server.
+
 
 ## Privacy and security
 
@@ -56,6 +58,7 @@ Browser (React PWA)  ──►  Express server  ──►  Gemini API
 - API routes check the request origin, limit request size and apply rate limits.
 - The caregiver PIN is stored as a salted PBKDF2-SHA256 hash, with a lockout after 5 wrong attempts.
 - Starter vocabulary is a template. This repository contains no real patient data.
+
 
 ## Run locally
 
