@@ -113,6 +113,10 @@ More Indian languages, offline Telugu voice, a larger open symbol set, caregiver
 ## Team
 
 
+
+
+
+
 | Name | Role | Contribution |
 
 | Sarika Jasmine | Team Lead and Developer | App architecture, face gesture mode, caregiver security, GitHub setup |
