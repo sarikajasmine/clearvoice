@@ -1,0 +1,11 @@
+{
+  "name": "Remix ClearVoice",
+  "description": "Offline-ready assistive communication board for speech disabilities with customizable symbols, clear speech pacing, accessibility controls, and user evaluation tools.",
+  "requestFramePermissions": [
+    "microphone",
+    "camera"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
